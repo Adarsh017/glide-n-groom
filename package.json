@@ -1,0 +1,8 @@
+{
+  "name": "glide-n-groom",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Glide N Groom — pet spa on wheels appointment planner",
+  "engines": { "node": ">=18" }
+}
